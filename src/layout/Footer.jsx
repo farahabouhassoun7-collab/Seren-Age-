@@ -5,7 +5,7 @@ import { FaInstagram } from "react-icons/fa6";
 import { FaFacebookF } from "react-icons/fa6";
 import { FaTwitter } from "react-icons/fa6";
 import { FaLinkedin } from "react-icons/fa";
-import "./footerStyle.css";
+import "./FooterStyle.css";
 import { useLocation } from 'react-router-dom';
 
 const Footer = () => {
