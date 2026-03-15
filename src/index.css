@@ -1,0 +1,390 @@
+@import "tailwindcss";
+
+
+
+.inter-font {
+  font-family: "Inter", sans-serif;
+}
+.arapey-font {
+  font-family: "Arapey", serif;
+  font-optical-sizing: 1.8rem;
+  font-weight: 400;
+  font-style: normal;
+}
+  
+html{
+  font-family: "Inter", sans-serif;
+}
+@theme {
+
+        /* BACKGROUND COLORS */
+  /* White / Light Scale */
+  --color-background-white: #ffffff;
+  --color-background-cream-100: #f9f9f3;
+  --color-background-gray-100: #f7f7f7;
+  --color-background-gray-200: #f5f5f5;
+  --color-background-gray-300: #f2f2ee;
+  --color-background-gray-400: #cacaca;
+
+  /* Blue Scale */
+  --color-background-blue-100: #def3fe;
+  --color-background-blue-300: #96c9e9;
+
+  /* Mint / Teal Scale */
+  --color-background-mint-100: #d2f6f2;
+  --color-background-mint-300: #bdd0cf;
+  --color-background-teal-600: #437d78;
+  --color-background-teal-700: #27645e;
+  --color-background-teal-800: #134a45;
+  --color-background-teal-900: #0d3d38;
+  --color-background-teal-900-10: #0d3d3826;
+
+  /* Beige / Yellow */
+  --color-background-beige-200: #f2ecd5;
+  --color-background-yellow-400: #d4c576;
+
+  /* Purple Scale */
+  --color-background-purple-500: #cf8dde;
+  --color-background-purple-600: #c569da;
+  --color-background-purple-600-80: #c569dacc;
+  --color-background-purple-700: #b344cd;
+  --color-background-purple-800: #874094;
+
+  /* =========================
+     TEXT COLORS
+  ========================== */
+
+  /* White Scale */
+  --color-text-white: #ffffff;
+  --color-text-cream-100: #f9f9f3;
+
+  /* Gray Scale */
+  --color-text-gray-400: #808080;
+  --color-text-gray-700: #333333;
+  --color-text-black: #000000;
+
+  /* Teal / Primary Scale */
+  --color-text-teal-700: #27645e;
+  --color-text-teal-900: #0d3d38;
+
+  /* Purple Scale */
+  --color-text-purple-900: #281139;
+
+}
+
+:root{
+          /* BACKGROUND COLORS */
+  /* White / Light Scale */
+  
+  --color-background-white: #ffffff;
+  --color-background-cream-100: #f9f9f3;
+  --color-background-gray-100: #f7f7f7;
+  --color-background-gray-200: #f5f5f5;
+  --color-background-gray-300: #f2f2ee;
+  --color-background-gray-400: #cacaca;
+
+  /* Blue Scale */
+  --color-background-blue-100: #def3fe;
+  --color-background-blue-300: #96c9e9;
+
+  /* Mint / Teal Scale */
+  --color-background-mint-100: #d2f6f2;
+  --color-background-mint-300: #bdd0cf;
+  --color-background-teal-600: #437d78;
+  --color-background-teal-700: #27645e;
+  --color-background-teal-800: #134a45;
+  --color-background-teal-900: #0d3d38;
+  --color-background-teal-900-10: #0d3d3826;
+
+  /* Beige / Yellow */
+  --color-background-beige-200: #f2ecd5;
+  --color-background-yellow-400: #d4c576;
+
+  /* Purple Scale */ 
+  --color-background-purple-500: #cf8dde;
+  --color-background-purple-600: #c569da;
+  --color-background-purple-600-80: #c569dacc;
+  --color-background-purple-700: #b344cd;
+  --color-background-purple-800: #874094;
+
+  /* =========================
+     TEXT COLORS
+  ========================== */
+
+  /* White Scale */
+  --color-text-white: #ffffff;
+  --color-text-cream-100: #f9f9f3;
+
+  /* Gray Scale */
+  --color-text-gray-400: #808080;
+  --color-text-gray-700: #333333;
+  --color-text-black: #000000;
+
+  /* Teal / Primary Scale */
+  --color-text-teal-700: #27645e;
+  --color-text-teal-900: #0d3d38;
+
+  /* Purple Scale */
+  --color-text-purple-900: #281139;
+
+}
+
+.center-container {
+  @apply mx-auto px-4 md:px-6 lg:px-6 max-w-7xl;
+}
+
+/* letter slide-up animation used by header button */
+@keyframes slideUp {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(0); }
+}
+
+.group:hover .animate-slide-up {
+  animation: slideUp 0.3s forwards;
+}
+
+/* previously we had a couple of utility animations (fade‑in and
+   a little "wave") but they weren’t being used in the project and only
+   bloated the stylesheet.  the only animation we still rely on is the
+   split‑text effect below. */
+
+/* Split text animation - each character moves up and down */
+@keyframes splitText {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-splitText {
+  animation: splitText 0.3s ease-in-out;
+}
+
+/* Apply animation to characters on button hover */
+.group:hover .split-char {
+  animation: splitText 0.3s ease-in-out;
+}
+
+
+/* Circle decoration in Hero Section */
+.circle-decoration {
+  position: absolute;
+  bottom: 40px;
+  left: -40px;
+  z-index: -10;
+  display: none;
+}
+
+@media (min-width: 991px) {
+  .circle-decoration {
+    display: block;
+  }
+}
+
+
+/* ================= HERO SECTION ================= */
+
+/* Hero Section Container */
+.hero-section {
+  background-color: var(--color-background-teal-700);
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+/* Hero Image Container */
+.hero-image-container {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hero Content Wrapper */
+.hero-content-wrapper {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Hero Content */
+.hero-content {
+  width: 100%;
+  max-width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-right: 2rem;
+}
+
+/* Small Line */
+.hero-small-line {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 9rem;
+  margin-bottom: .5rem;
+}
+
+.hero-icon {
+  width: 1rem;
+}
+
+.hero-small-text {
+  color: var(--color-text-cream-100);
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+/* Hero Title */
+.hero-title {
+  font-family: "Arapey", serif;
+  color: white;
+  font-size: clamp(32px, 5vw, 66px);
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+/* Hero Paragraph */
+.hero-paragraph {
+  color: var(--color-text-cream-100);
+  font-size: clamp(13px, 1.2vw, 15px);
+  max-width: 580px;
+  line-height: 1.6;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+/* ================= RESPONSIVE: 478px - 990px ================= */
+@media (min-width: 478px) and (max-width: 990px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 8rem;
+  }
+
+  .hero-image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 500px;
+    order: 2;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .hero-content-wrapper {
+    order: 1;
+    padding-bottom: 3rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .hero-small-line {
+    margin-top: 0;
+  }
+
+  .hero-title {
+    font-size: clamp(36px, 6vw, 48px);
+  }
+
+  .hero-paragraph {
+    font-size: clamp(14px, 2vw, 16px);
+    max-width: 100%;
+  }
+
+  .hero-buttons {
+    gap: 1rem;
+  }
+}
+
+
+/* ================= RESPONSIVE: Below 478px ================= */
+@media (max-width: 477px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 8rem;
+  }
+
+  .hero-image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+    order: 2;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .hero-content-wrapper {
+    order: 1;
+    padding-bottom: 3rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .hero-small-line {
+    margin-top: 0;
+  }
+
+  .hero-title {
+    font-size: clamp(28px, 8vw, 36px);
+  }
+
+  .hero-paragraph {
+    font-size: clamp(13px, 3vw, 15px);
+    max-width: 100%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,28 @@
+<svg width="590" height="340" viewBox="0 0 590 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_541_7296)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M119.566 231.637C119.566 146.705 50.7141 77.8542 -34.2171 77.8542C-119.149 77.8542 -188 146.705 -188 231.637H119.566Z" fill="#CF8DDE"/>
+</g>
+<g clip-path="url(#clip1_541_7296)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M118.325 539.203C203.257 539.203 272.108 470.351 272.108 385.42C272.108 300.488 203.257 231.637 118.325 231.637L118.325 539.203Z" fill="#BDD0CF"/>
+</g>
+<g clip-path="url(#clip2_541_7296)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M470.434 231.637C470.434 146.705 539.286 77.8542 624.217 77.8542C709.149 77.8542 778 146.705 778 231.637H470.434Z" fill="#696460"/>
+</g>
+<g clip-path="url(#clip3_541_7296)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M471.675 539.203C386.743 539.203 317.892 470.351 317.892 385.42C317.892 300.488 386.743 231.637 471.675 231.637L471.675 539.203Z" fill="#27645E"/>
+</g>
+<defs>
+<clipPath id="clip0_541_7296">
+<rect width="307.566" height="307.566" fill="white" transform="translate(-188 0.962891)"/>
+</clipPath>
+<clipPath id="clip1_541_7296">
+<rect width="307.566" height="307.566" fill="white" transform="matrix(0 1 -1 0 349 231.637)"/>
+</clipPath>
+<clipPath id="clip2_541_7296">
+<rect width="307.566" height="307.566" fill="white" transform="matrix(-1 0 0 1 778 0.962891)"/>
+</clipPath>
+<clipPath id="clip3_541_7296">
+<rect width="307.566" height="307.566" fill="white" transform="matrix(0 1 1 0 241 231.637)"/>
+</clipPath>
+</defs>
+</svg>

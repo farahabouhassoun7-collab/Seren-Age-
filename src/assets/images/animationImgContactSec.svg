@@ -1,0 +1,23 @@
+<svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_159_7097)">
+<mask id="mask0_159_7097" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="99" height="99">
+<path d="M-0.000120594 72.9592L25.4141 0L98.3733 25.4142L72.9591 98.3734L-0.000120594 72.9592Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_159_7097)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M49.1897 49.1779C56.2014 29.0332 45.5583 7.01691 25.4141 2.22178e-06L-0.000120594 72.9592C20.1441 79.9762 42.1622 69.3371 49.1835 49.1955C42.1717 69.3404 52.8151 91.3566 72.9591 98.3734L98.3733 25.4142C78.2293 18.3973 56.2109 29.0365 49.1897 49.1779Z" fill="#D463EB"/>
+</g>
+<g filter="url(#filter0_f_159_7097)">
+<rect width="10.0443" height="19.3159" transform="matrix(-0.935216 -0.354077 -0.354077 0.935216 89.8745 33.6895)" fill="white" fill-opacity="0.6"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_159_7097" x="64.6416" y="21.1328" width="34.2329" height="39.6211" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.5" result="effect1_foregroundBlur_159_7097"/>
+</filter>
+<clipPath id="clip0_159_7097">
+<rect width="77.2589" height="77.2589" fill="white" transform="matrix(-0.328948 0.944348 0.944348 0.328948 25.4141 0)"/>
+</clipPath>
+</defs>
+</svg>

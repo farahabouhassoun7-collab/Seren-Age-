@@ -1,0 +1,282 @@
+/* ================= FOOTER SECTION ================= */
+
+.footer-section {
+  background-color: var(--color-background-teal-900);
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+/* نفس عرض الهيرو */
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ================= TOP CONTENT ================= */
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 90px;
+  margin-bottom: 60px;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-logo img {
+  height: 32px;
+}
+
+.footer-text {
+  color: var(--color-background-cream-100);
+  max-width: 390px;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+}
+
+.icon-wrapper:hover {
+  background-color: white;
+}
+
+.icon-footer {
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.icon-wrapper:hover .icon-footer {
+  color: var(--color-background-teal-900);
+}
+
+/* ================= NAVS ================= */
+
+.footer-navs {
+  display: flex;
+  gap: 180px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  color: white;
+}
+
+.footer-nav h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: white;
+}
+
+/* تقليل المسافة بالناف الأخيرة */
+
+.footer-nav-template {
+  gap: 16px;
+}
+
+/* ================= DASH LINE ================= */
+
+.footer-divider {
+  width: 100%;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+  margin: 60px 0 30px 0;
+}
+
+/* ================= BOTTOM ================= */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-background-cream-100);
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1165px) {
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 80px;
+  }
+
+  .footer-navs {
+    gap: 220px;
+  }
+
+}
+
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 820px) {
+
+  .footer-section {
+    padding-top: 70px;
+    padding-bottom: 50px;
+  }
+
+  .footer-navs {
+    gap: 120px;
+  }
+
+}
+@media (max-width:621px) {
+   
+  .footer-navs {
+    gap: 80px;
+  }
+  
+}
+@media (max-width:540px) {
+   
+  .footer-navs {
+    gap: 50px;
+  }
+  
+}
+
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 478px) {
+
+  .footer-content {
+    gap: 60px;
+  }
+
+  /* NAVS تصير عمودين */
+
+  .footer-navs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  /* الزر يأخذ العرض كامل */
+
+  .footer-button button {
+    width: 100%;
+  }
+
+  /* النص يصغر شوي */
+
+  .footer-text {
+    font-size: 16px;
+  }
+
+  /* ترتيب الكوبي رايت */
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    align-items: start;
+  }
+
+}
+ 
+@media (max-width:336px) {
+  .footer-nav.text-nav{
+    font-size:13px ;
+  }
+  
+}
+
+
+/* ================= تحسينات إضافية للريسبونسيف ================= */
+
+@media (max-width: 380px) {
+  .footer-navs {
+    gap: 30px;
+  }
+  
+  .footer-nav h4 {
+    font-size: 16px;
+  }
+  
+  .footer-text {
+    font-size: 15px;
+  }
+  
+  .footer-bottom {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 320px) {
+  .footer-navs {
+    gap: 20px;
+  }
+  
+  .footer-social {
+    gap: 8px;
+  }
+  
+  .icon-wrapper {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .icon-footer {
+    font-size: 18px;
+  }
+}
+/* ========== LIGHT VERSION FOR SERVICES PAGE ========== */
+.footer-section.footer-light .footer-text,
+.footer-section.footer-light .footer-nav h4,
+.footer-section.footer-light .footer-nav .text-nav,
+.footer-section.footer-light .footer-bottom p {
+  color: #1e293b; /* لون داكن مناسب للخلفية الفاتحة */
+}
+
+/* أيقونات التواصل الاجتماعي */
+.footer-section.footer-light .icon-footer {
+  color: #1e293b;
+}
+
+.footer-section.footer-light .icon-wrapper:hover {
+  background-color: #1e293b;
+}
+
+.footer-section.footer-light .icon-wrapper:hover .icon-footer {
+  color: #ffffff;
+}
+
+/* الخط المتقطع */
+.footer-section.footer-light .footer-divider {
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.3);
+}
