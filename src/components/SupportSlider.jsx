@@ -12,7 +12,7 @@ import roundedsupportcard2 from "../assets/images/roundedsupportcard2.png";
 import roundedsupportcard3 from "../assets/images/roundedsupportcard3.png";
 import roundedsupportcard4 from "../assets/images/roundedsupportcard4.png";
 import roundedsupportcard5 from "../assets/images/roundedsupportcard5.png";
-import "./supportSliderStyle.css";
+import "./SupportSliderStyle.css";
 
 const SuportSlider = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
